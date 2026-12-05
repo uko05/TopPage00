@@ -83,6 +83,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cardArcanaTrade: "原神アルカナ交換所",
       cardUPoint: "うーこポイント交換所",
       cardUkoAuction: "うーこオークション",
+      cardUpChinchiro: "UPチンチロ",
     },
     en: {
       homeTitle: "Uko's Room",
@@ -120,6 +121,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cardArcanaTrade: "Genshin Arcana Trade(JP Only)",
       cardUPoint: "Uko Point Exchange",
       cardUkoAuction: "Uko Auction",
+      cardUpChinchiro: "UP Chinchiro",
     },
   };
 

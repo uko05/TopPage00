@@ -78,6 +78,7 @@
       children: [
         { label: 'うーこポイント交換所', url: 'https://uko05.github.io/08_UPoint/' },
         { label: 'うーこオークション', url: 'https://uko05.github.io/26_UkoAuction/' },
+        { label: 'UPチンチロ', url: 'https://uko05.github.io/28_UpChinchiro/' },
       ]
     },
   ];
