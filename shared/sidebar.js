@@ -71,6 +71,7 @@
         { label: '原神おみくじ', url: 'https://uko05.github.io/14_GenshinOmikuji/' },
         { label: 'NTEチェッカー', url: 'https://uko05.github.io/16_NTEChecker/' },
         { label: '原神・スタレ画面メーカー', url: 'https://uko05.github.io/22_PlayMaker/' },
+        { label: 'UPチンチロ', url: 'https://uko05.github.io/28_UpChinchiro/' },
       ]
     },
     {
@@ -78,7 +79,6 @@
       children: [
         { label: 'うーこポイント交換所', url: 'https://uko05.github.io/08_UPoint/' },
         { label: 'うーこオークション', url: 'https://uko05.github.io/26_UkoAuction/' },
-        { label: 'UPチンチロ', url: 'https://uko05.github.io/28_UpChinchiro/' },
       ]
     },
   ];
