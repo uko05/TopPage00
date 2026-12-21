@@ -59,6 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
       secCheck: "チェックシート",
       secGame: "ゲーム",
       secUkoPoint: "うーこポイント",
+      secSilverPalace: "白銀の城",
       friend: "＜友達ください…",
       accountLink: "アカウント管理（登録は任意です）",
       langJa: "JP",
@@ -84,6 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cardUPoint: "うーこポイント交換所",
       cardUkoAuction: "うーこオークション",
       cardUpChinchiro: "UPチンチロ",
+      cardSilverPalaceKeiji: "啓示まとめ",
     },
     en: {
       homeTitle: "Uko's Room",
@@ -97,6 +99,7 @@ document.addEventListener("DOMContentLoaded", () => {
       secCheck: "Check Sheet",
       secGame: "Game",
       secUkoPoint: "Uko Points",
+      secSilverPalace: "Silver Palace",
       friend: "< Follow me on X!",
       accountLink: "Account Center (registration optional)",
       langJa: "JP",
@@ -122,6 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cardUPoint: "Uko Point Exchange",
       cardUkoAuction: "Uko Auction",
       cardUpChinchiro: "UP Chinchiro",
+      cardSilverPalaceKeiji: "Epiphanies(JP Only)",
     },
   };
 

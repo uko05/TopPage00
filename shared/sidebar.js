@@ -81,6 +81,12 @@
         { label: 'うーこオークション', url: 'https://uko05.github.io/26_UkoAuction/' },
       ]
     },
+    {
+      label: '白銀の城',
+      children: [
+        { label: '啓示まとめ', url: 'https://uko05.github.io/SilverPalace30/' },
+      ]
+    },
   ];
 
   /* ===================================================================
