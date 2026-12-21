@@ -84,7 +84,7 @@
     {
       label: '白銀の城',
       children: [
-        { label: '啓示まとめ', url: 'https://uko05.github.io/30_SilverEpiphany/' },
+        { label: 'ビルドチェック', url: 'https://uko05.github.io/30_SilverEpiphany/' },
       ]
     },
   ];

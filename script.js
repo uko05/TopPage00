@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cardUPoint: "うーこポイント交換所",
       cardUkoAuction: "うーこオークション",
       cardUpChinchiro: "UPチンチロ",
-      cardSilverPalaceKeiji: "啓示まとめ",
+      cardSilverPalaceKeiji: "ビルドチェック",
     },
     en: {
       homeTitle: "Uko's Room",
@@ -125,7 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cardUPoint: "Uko Point Exchange",
       cardUkoAuction: "Uko Auction",
       cardUpChinchiro: "UP Chinchiro",
-      cardSilverPalaceKeiji: "Epiphanies(JP Only)",
+      cardSilverPalaceKeiji: "Build Check(JP Only)",
     },
   };
 
