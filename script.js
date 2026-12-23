@@ -125,7 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
       cardUPoint: "Uko Point Exchange",
       cardUkoAuction: "Uko Auction",
       cardUpChinchiro: "UP Chinchiro",
-      cardSilverPalaceKeiji: "Build Check(JP Only)",
+      cardSilverPalaceKeiji: "Build Check",
     },
   };
 
